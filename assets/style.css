@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  background: #f5f5f7;
+  color: #1d1d1f;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Cabeçalho */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid #e5e5e7;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  font-size: 15px;
+  color: #55555b;
+}
+
+.nav-links a:hover {
+  color: #0071e3;
+}
+
+/* Página inicial */
+
+.hero {
+  text-align: center;
+  padding: 120px 24px;
+  background: radial-gradient(
+    ellipse at top,
+    #e5e8ff,
+    #f5f5f7 65%
+  );
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #6554b5;
+}
+
+h1 {
+  font-size: clamp(44px, 8vw, 100px);
+  line-height: 1.04;
+  letter-spacing: -0.07em;
+  margin: 24px auto;
+  max-width: 1000px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.5;
+  color: #66666b;
+}
+
+/* Botões */
+
+.button,
+.btn-contact {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 100px;
+  background: #1d1d1f;
+  color: white;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.button:hover,
+.btn-contact:hover {
+  background: #5541b5;
+  transform: translateY(-2px);
+}
+
+/* Celular */
+
+@media (max-width: 700px) {
+  .navbar {
+    justify-content: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero {
+    padding: 80px 20px;
+  }
+}
