@@ -1,19 +1,67 @@
 ---
 layout: default
-title: Início
+title: Kadí Estúdio
 ---
 
 <section class="hero">
-  <span class="eyebrow">ESTÚDIO CRIATIVO</span>
+  <span class="eyebrow">
+    KADÍ ESTÚDIO · DESIGN & CONTEÚDO
+  </span>
 
-  <h1>Kadi Estúdio Criativo</h1>
+  <h1>
+    Criatividade que transforma marcas.
+  </h1>
 
   <p>
-    Design e experiências digitais para marcas
-    que querem se destacar.
+    Identidade visual, conteúdo e experiências
+    digitais pensados para valorizar sua marca
+    e criar conexões de verdade.
   </p>
 
-  <a class="button" href="{{ '/servicos.html' | relative_url }}">
-    Conhecer serviços
+  <a class="button" href="#areas">
+    Explorar serviços
   </a>
+
+  {% if site.whatsapp and site.whatsapp != blank %}
+    <a class="button"
+       href="https://wa.me/{{ site.whatsapp }}"
+       target="_blank"
+       rel="noopener noreferrer">
+      Solicitar orçamento
+    </a>
+  {% endif %}
+</section>
+
+<section class="hero" id="sobre">
+  <span class="eyebrow">O ESTÚDIO</span>
+
+  <h2>Conheça o Kadí Estúdio</h2>
+
+  <p>
+    O Kadí Estúdio une estratégia, design e
+    produção de conteúdo para construir marcas
+    com personalidade. Da identidade visual à
+    presença digital, desenvolvemos projetos
+    que traduzem a essência de cada negócio
+    em experiências visuais consistentes
+    e memoráveis.
+  </p>
+</section>
+
+<section class="hero" id="areas">
+  <span class="eyebrow">NOSSAS ESPECIALIDADES</span>
+
+  <h2>O que fazemos</h2>
+
+  <p>
+    Explore nossas áreas criativas.
+  </p>
+
+  <div class="service-list">
+    <h3>01 — Identidade Visual</h3>
+    <h3>02 — Social Media</h3>
+    <h3>03 — Criação de Sites</h3>
+    <h3>04 — Produção Audiovisual</h3>
+    <h3>05 — Fotografia e Eventos</h3>
+  </div>
 </section>
