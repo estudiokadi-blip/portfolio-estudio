@@ -1,0 +1,25 @@
+<header class="header">
+  <nav class="navbar">
+
+    <a class="logo" href="{{ '/' | relative_url }}">
+      {{ site.title }}
+    </a>
+
+    <div class="nav-links">
+      <a href="{{ '/' | relative_url }}">Início</a>
+      <a href="{{ '/sobre.html' | relative_url }}">O estúdio</a>
+      <a href="{{ '/servicos.html' | relative_url }}">Serviços</a>
+      <a href="{{ '/planos.html' | relative_url }}">Planos</a>
+    </div>
+
+    {% if site.whatsapp and site.whatsapp != blank %}
+      <a class="btn-contact"
+         href="https://wa.me/{{ site.whatsapp }}"
+         target="_blank"
+         rel="noopener noreferrer">
+        WhatsApp
+      </a>
+    {% endif %}
+
+  </nav>
+</header>
